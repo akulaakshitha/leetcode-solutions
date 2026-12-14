@@ -18,6 +18,7 @@ Topics:
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0137-single-number-ii](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0137-single-number-ii) |
+| [0200-number-of-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0260-single-number-iii](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0260-single-number-iii) |
 | [0303-range-sum-query-immutable](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0912-sort-an-array](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0912-sort-an-array) |
@@ -33,6 +34,7 @@ Topics:
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0200-number-of-islands) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -81,14 +83,17 @@ Topics:
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Sorting
 |  |
