@@ -78,18 +78,21 @@ Topics:
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0785-is-graph-bipartite](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [1791-find-center-of-star-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -131,4 +134,8 @@ Topics:
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+## Hash Table
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0133-clone-graph) |
 <!---LeetCode Topics End-->
