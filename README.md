@@ -23,6 +23,7 @@ Topics:
 | [0303-range-sum-query-immutable](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0417-pacific-atlantic-water-flow](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0912-sort-an-array](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0912-sort-an-array) |
+| [0997-find-the-town-judge](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0997-find-the-town-judge) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2270-number-of-ways-to-split-array](https://github.com/akulaakshitha/leetcode-solutions/tree/master/2270-number-of-ways-to-split-array) |
@@ -83,6 +84,7 @@ Topics:
 | [0133-clone-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0684-redundant-connection](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+| [0997-find-the-town-judge](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Depth-First Search
@@ -146,4 +148,5 @@ Topics:
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0133-clone-graph) |
+| [0997-find-the-town-judge](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
