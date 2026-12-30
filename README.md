@@ -26,6 +26,7 @@ Topics:
 | [0912-sort-an-array](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0997-find-the-town-judge](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0997-find-the-town-judge) |
 | [1020-number-of-enclaves](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1020-number-of-enclaves) |
+| [1162-as-far-from-land-as-possible](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1162-as-far-from-land-as-possible) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1254-number-of-closed-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -43,6 +44,7 @@ Topics:
 | [0200-number-of-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [1020-number-of-enclaves](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1020-number-of-enclaves) |
+| [1162-as-far-from-land-as-possible](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 ## Bit Manipulation
 |  |
@@ -76,6 +78,7 @@ Topics:
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0338-counting-bits) |
+| [1162-as-far-from-land-as-possible](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1162-as-far-from-land-as-possible) |
 ## String
 |  |
 | ------- |
@@ -121,6 +124,7 @@ Topics:
 | [0684-redundant-connection](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/akulaakshitha/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1020-number-of-enclaves) |
+| [1162-as-far-from-land-as-possible](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akulaakshitha/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
